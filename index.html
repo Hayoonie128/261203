@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#172b4c"><title>Hàn Ca · Tiếng Hàn ở xưởng</title><link rel="stylesheet" href="./style.css"></head>
+<body><main><header><p class="eyebrow">HÀN CA <span lang="ko">현장 한국어</span></p><h1>Tiếng Hàn ở xưởng</h1><p>Trợ lý song ngữ cho người Việt luyện giao tiếp trong ca làm.</p></header>
+<div class="layout"><aside aria-labelledby="topics"><h2 id="topics">Chọn tình huống</h2><p>Hoặc gõ câu hỏi bằng tiếng Việt hay tiếng Hàn.</p><div id="prompts"></div><div class="note"><strong>Bản mẫu học tập</strong><br>Chỉ chạy API trong bản dev riêng tư. Tin nhắn được gửi đến OpenAI khi thử API; không nhập thông tin cá nhân hoặc dữ liệu nội bộ.</div></aside>
+<section class="chat" aria-label="Chatbot luyện tiếng Hàn"><div class="chat-head"><div><strong>Trợ lý Hàn Ca</strong><small>Phản hồi tiếng Hàn · giải nghĩa tiếng Việt</small></div><button id="reset" type="button">Bắt đầu lại</button></div>
+<p id="api-status" role="status" class="status"></p><div id="log" role="log" aria-label="Nội dung trò chuyện" aria-live="polite" tabindex="0"></div>
+<form id="chat-form"><label class="sr" for="input">Tin nhắn</label><input id="input" maxlength="300" autocomplete="off" placeholder="Ví dụ: Xin đổi ca nói thế nào?"><button class="primary" id="send" type="submit">Gửi</button></form>
+</section></div></main><script type="module" src="./main.js"></script></body></html>
